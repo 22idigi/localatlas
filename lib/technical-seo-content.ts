@@ -15,7 +15,7 @@ export const technicalGuides = [
       ],
       [
         false,
-        "Start with the item ID, target country and exact feed link in Merchant Center. Record feed price and currency, the price displayed when you open that link in a fresh browser, the structured-data price, price at checkout with the same variant without extras, and the timestamp of the last inventory or price refresh. Repeat the comparison for availability. Use the item’s intended market and a logged-out session so saved preferences don’t hide the problem."
+        "Start with the item ID, target country and exact feed link in Merchant Center. Record feed price and currency, the price displayed when you open that link in a fresh browser, the structured-data price, price at checkout with the same variant without extras, and the timestamp of the last inventory or price refresh. Repeat the comparison for availability. For a multi-market store, use one worksheet row per country: country | exact SKU and final URL | displayed price, currency and availability | markup price, currency and availability | feed price, currency and availability | feed processed time. Reuse the same SKU for every served market so a market mismatch stands out. Use the item’s intended market and a logged-out session so saved preferences don’t hide the problem."
       ],
       [
         false,
@@ -58,7 +58,7 @@ export const technicalGuides = [
       ],
       [
         false,
-        "For a permanently discontinued item with a close replacement, redirect to that replacement and update your links to point directly there. If people still need manuals or compatibility information, a useful product archive may serve them better than a redirect; don’t pretend it’s for sale. If nothing equivalent exists and the old page no longer serves a purpose, remove it and return 404 or 410. Don’t redirect a dead item to the homepage to make Search Console look cleaner. Google’s crawling error guidance"
+        "For a permanently discontinued item with a close replacement, redirect to that replacement and update your links to point directly there. If people still need manuals or compatibility information, a useful product archive may serve them better than a redirect; don’t pretend it’s for sale. If nothing equivalent exists and the old page no longer serves a purpose, remove it and return 404 or 410. Don’t redirect a dead item to the homepage to make Search Console look cleaner. See Google’s crawling error guidance for what happens when a page returns the wrong status."
       ],
       [
         true,
