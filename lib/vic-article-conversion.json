@@ -1,0 +1,102 @@
+{
+  "small-business-cybersecurity-checklist": {
+    "scenario": "A Dandenong wholesaler can miss a day of website enquiries. Losing access to invoices just before dispatch is a different problem.",
+    "action": "Put email, orders, invoices and payroll on one page. For each, name who can get it running again and how you would verify that.",
+    "cta": "Find your first three fixes"
+  },
+  "holiday-cybersecurity-checklist": {
+    "scenario": "Your Ballarat shop stays open over the long weekend, but the person who approves supplier payments is away.",
+    "action": "Name a backup approver before the break. Tell staff which requests must wait and where to call if a payment or outage cannot.",
+    "cta": "Check your long-weekend handover"
+  },
+  "incident-response-plan-template": {
+    "scenario": "A Geelong builder loses access to its shared inbox before subcontractors are due to arrive. The supervisor needs to know who can take charge.",
+    "action": "Write down who leads, who keeps the timeline and how you’ll contact both without using the affected inbox.",
+    "cta": "Build your first-hour response plan"
+  },
+  "ransomware-recovery-readiness": {
+    "scenario": "A Bendigo supplier has a green backup report, but no one has opened a restored order on a spare device.",
+    "action": "Have your support provider restore a sample in a safe test environment and ask the dispatch team to check it is usable.",
+    "cta": "Check whether your backups can bring you back"
+  },
+  "cybersecurity-risk-register": {
+    "scenario": "A Moorabbin workshop has a list of technical warnings but doesn't know which one could actually stop next week’s jobs.",
+    "action": "For each risk, write down what would stop, how long you could work around it and who can decide what to fix.",
+    "cta": "Turn your biggest risks into named actions"
+  },
+  "vendor-security-questionnaire": {
+    "scenario": "A Richmond studio is hiring a payroll provider. The owner wants to know who else can see staff records and how to get them back if the contract ends.",
+    "action": "Ask what data is held, who has access, what happens during an incident and how records are returned or deleted.",
+    "cta": "Check a supplier before signing"
+  },
+  "choose-a-cyber-security-review": {
+    "scenario": "A Melbourne importer has two proposals called a security review. One checks email and backups; the other looks only at the public site.",
+    "action": "Give both providers the same list of systems and ask which are included, what proof they’ll provide and what happens after fixes.",
+    "cta": "Get a review scope you can compare"
+  },
+  "cyber-insurance-questionnaire-preparation": {
+    "scenario": "A Frankston practice uses two hosted systems. Its IT provider confirms sign-in protection for one, but the other is still unverified.",
+    "action": "Mark the second system as unverified and ask the relevant owner for dated evidence. Send interpretation questions to your broker or insurer.",
+    "cta": "Organise evidence for your questionnaire"
+  },
+  "website-security-audit-cost-india": {
+    "scenario": "A Footscray bakery needs its catering form reviewed. A nearby retailer takes payments and has dealer accounts. Both have a website, but the work isn’t comparable.",
+    "action": "List your environments, accounts and integrations. Ask each reviewer to quote the same coverage, reporting and retest terms.",
+    "cta": "Get a like-for-like website review quote"
+  },
+  "multi-location-business-cybersecurity-checklist": {
+    "scenario": "A retailer shares one ordering platform across Preston, Werribee and Geelong, but each outlet has its own support provider.",
+    "action": "Choose one access and recovery checklist, run it at every outlet, and record each local exception with an owner and a due date.",
+    "cta": "Set one security baseline across your sites"
+  },
+  "shopify-security-checklist": {
+    "scenario": "A Fitzroy brand adds a fulfilment partner just before a sale. It’s easy to leave the partner with more store access than it needs.",
+    "action": "Review staff, collaborators and installed apps against the work each actually does. Confirm who owns checkout and who handles urgent changes.",
+    "cta": "Review your Shopify access before the sale"
+  },
+  "wordpress-maintenance-checklist": {
+    "scenario": "A Torquay accommodation site depends on weekend enquiries. The owner can’t remember whether a recent update was checked against the booking form.",
+    "action": "Agree who backs up, updates and checks the site, then ask them to confirm a test enquiry reaches the right inbox after each change.",
+    "cta": "Check your WordPress maintenance plan"
+  },
+  "website-backup-restore-checklist": {
+    "scenario": "A Mornington Peninsula winery changed booking providers last year, but nobody has checked whether the website backup includes its current booking settings.",
+    "action": "Restore a sample away from the live site and check that the important pages, media and form settings are available.",
+    "cta": "Check what your website backup really restores"
+  },
+  "business-email-compromise-checklist": {
+    "scenario": "A property office in Box Hill sees a sent payment email the account holder doesn’t recognise. End-of-day settlements are still underway.",
+    "action": "Use a separate verified contact channel to alert your payment approver and IT support. Preserve the original message and log the time.",
+    "cta": "Plan what to do when a mailbox looks wrong"
+  },
+  "invoice-fraud-prevention": {
+    "scenario": "An Epping trade business gets a convincing invoice just before the weekly payment run. The job number is right, but the payee details differ.",
+    "action": "Match the invoice to the approved job and flag any first-time or changed payee for another person to verify before release.",
+    "cta": "Make invoice checks part of your payment run"
+  },
+  "vendor-bank-details-verification": {
+    "scenario": "A Shepparton grower gets a message that a regular freight supplier has changed accounts. The person who usually takes supplier calls is out.",
+    "action": "Call the supplier on the number you already hold, log the confirmation, and have a separate person approve the change.",
+    "cta": "Set a safer process for supplier account changes"
+  },
+  "google-workspace-offboarding-checklist": {
+    "scenario": "A Carlton agency’s departing account manager owns the folder with next month’s client deadlines. Removing access alone won’t hand over the work.",
+    "action": "Assign the client files and shared-mail responsibilities before the departure. Have the replacement confirm access, then complete the access removal.",
+    "cta": "Build your Google Workspace offboarding checklist"
+  },
+  "mfa-rollout-small-business": {
+    "scenario": "A Warrnambool office is ready to switch on extra sign-in protection, but its bookkeeper may not have a usable recovery option away from work.",
+    "action": "Pilot enrolment and recovery with a small group, then cover the highest-impact roles and put the support route in writing.",
+    "cta": "Plan an MFA rollout your team can use"
+  },
+  "secure-payment-gateway-checklist": {
+    "scenario": "A Daylesford operator takes deposits online. The owner isn’t sure who can issue refunds or what staff should say if checkout fails.",
+    "action": "Check who can issue or approve refunds, and agree how staff reconcile deposits without asking customers to send card details.",
+    "cta": "Check your checkout and refund controls"
+  },
+  "google-business-profile-ownership-checklist": {
+    "scenario": "A South Melbourne café changes agencies and finds that its team can’t update the long-weekend hours in Google Maps.",
+    "action": "Confirm day-to-day access and who holds primary ownership. Add an approved backup under the business’s control and remove outdated access.",
+    "cta": "Verify who controls your Google Business Profile"
+  }
+}

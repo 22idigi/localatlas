@@ -28,6 +28,8 @@ export const cyberPaths = [
   cyberBase,
   `${cyberBase}/checklist`,
   `${cyberBase}/review`,
+  `${cyberBase}/victoria`,
+  `${cyberBase}/dashboard`,
   ...cyberArticles.map(({slug}) => `${cyberBase}/${slug}`),
 ];
 
