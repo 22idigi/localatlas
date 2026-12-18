@@ -1,10 +1,10 @@
 export const opsArticles = [
   {
     "slug": "small-business-cybersecurity-checklist",
-    "title": "Small Business Cybersecurity Checklist for India",
-    "keyword": "small business cybersecurity checklist India",
-    "description": "A Pune wholesaler can tolerate a broken marketing form briefly, but not the loss of invoicing on dispatch morning.",
-    "intro": "A Pune wholesaler can tolerate a broken marketing form briefly, but not the loss of invoicing on dispatch morning. Start with continuity, then decide which controls matter.",
+    "title": "Small business cybersecurity checklist for Australian teams",
+    "keyword": "small business cybersecurity checklist Australia",
+    "description": "A practical first pass for business owners: account access, payment changes and backup recovery that a deputy can verify.",
+    "intro": "A Dandenong wholesaler can tolerate a broken marketing form briefly, but not the loss of invoicing on dispatch morning. Start with continuity, then decide which controls matter.",
     "sections": [
       {
         "heading": "Inventory essential services",
@@ -36,15 +36,15 @@ export const opsArticles = [
     "question": "Where should a small team begin?",
     "answer": "Secure email and admin accounts and prove you can recover an essential workflow.",
     "source": {
-      "label": "CERT-In: Cybersecurity baseline for small businesses",
-      "url": "https://www.cert-in.org.in/s2cMainServlet?VLCODE=CIAD-2025-0018&pageid=PUBVLNOTES02"
+      "label": "ASD’s small business cyber security handbook",
+      "url": "https://www.cyber.gov.au/publication/small-business-cyber-security-handbook"
     }
   },
   {
     "slug": "holiday-cybersecurity-checklist",
-    "title": "Holiday Cyber Checklist for Indian SMEs",
-    "keyword": "holiday cybersecurity checklist India",
-    "description": "A festival break still leaves orders and urgent supplier calls coming in.",
+    "title": "Holiday cybersecurity checklist for small businesses",
+    "keyword": "holiday cybersecurity checklist Australia",
+    "description": "Give staff a clear handover for logins, bookings and supplier payments when the usual decision-makers are away.",
     "intro": "A festival break still leaves orders and urgent supplier calls coming in. The security risk is the gap in normal staffing, not the fact that the office is closed.",
     "sections": [
       {
@@ -84,7 +84,7 @@ export const opsArticles = [
   {
     "slug": "incident-response-plan-template",
     "title": "Cyber Incident Response Plan Template for SMEs",
-    "keyword": "cyber incident response plan template India SME",
+    "keyword": "cyber incident response plan template Australia small business",
     "description": "When billing email is unavailable before payroll, the first question is who has authority to act.",
     "intro": "When billing email is unavailable before payroll, the first question is who has authority to act. Write a one-page plan for managers, separate from technical procedures.",
     "sections": [
@@ -125,7 +125,7 @@ export const opsArticles = [
   {
     "slug": "ransomware-recovery-readiness",
     "title": "Ransomware Recovery Readiness for SMEs",
-    "keyword": "ransomware recovery readiness India SME",
+    "keyword": "ransomware recovery readiness Australia small business",
     "description": "A green backup status does not prove your accounts system can open after disruption.",
     "intro": "A green backup status does not prove your accounts system can open after disruption. Measure usable recovery, not the number of archives.",
     "sections": [
@@ -166,7 +166,7 @@ export const opsArticles = [
   {
     "slug": "cybersecurity-risk-register",
     "title": "Cybersecurity Risk Register for a Small Business",
-    "keyword": "cybersecurity risk register template India SME",
+    "keyword": "cybersecurity risk register template Australia small business",
     "description": "A risk register is a decision log, not a list of every cyber threat.",
     "intro": "A risk register is a decision log, not a list of every cyber threat. Start with five scenarios that would materially disrupt a normal week.",
     "sections": [
@@ -206,9 +206,9 @@ export const opsArticles = [
   },
   {
     "slug": "vendor-security-questionnaire",
-    "title": "Vendor Security Questionnaire for Indian SMEs",
-    "keyword": "vendor security questionnaire India SME",
-    "description": "A payroll provider processes employee information.",
+    "title": "Vendor security questionnaire for small businesses",
+    "keyword": "vendor security questionnaire Australia",
+    "description": "Ask suppliers about data access, recovery and what happens when the contract ends. Start with this practical questionnaire.",
     "intro": "A payroll provider processes employee information. A stationery supplier typically does not. Tailor the questionnaire to the data and disruption risks involved.",
     "sections": [
       {
@@ -247,9 +247,9 @@ export const opsArticles = [
   },
   {
     "slug": "choose-a-cyber-security-review",
-    "title": "How to Choose a Cyber Review for an Indian SME",
-    "keyword": "choose cybersecurity review India SME",
-    "description": "A retailer improving recovery and a developer checking release controls need different reviews.",
+    "title": "How to choose a cyber readiness review",
+    "keyword": "cyber security review small business Australia",
+    "description": "Compare cybersecurity quotes by scope, expected handover and follow-up, not by how many tools a provider mentions.",
     "intro": "A retailer improving recovery and a developer checking release controls need different reviews. In a request for quotes, describe the business outcome before listing tools.",
     "sections": [
       {
@@ -289,7 +289,7 @@ export const opsArticles = [
   {
     "slug": "cyber-insurance-questionnaire-preparation",
     "title": "Preparing for a Cyber Insurance Questionnaire",
-    "keyword": "cyber insurance questionnaire preparation India SME",
+    "keyword": "cyber insurance questionnaire preparation Australia small business",
     "description": "This checklist helps gather company facts.",
     "intro": "This checklist helps gather company facts. It does not interpret insurance terms, advise what cover to buy or assess whether any claim would be paid.",
     "sections": [
@@ -371,7 +371,7 @@ export const opsArticles = [
   {
     "slug": "multi-location-business-cybersecurity-checklist",
     "title": "Cybersecurity Checklist for Multi-Location Businesses",
-    "keyword": "multi-location business cybersecurity checklist India",
+    "keyword": "multi-location business cybersecurity checklist Australia",
     "description": "Ten outlets may share one cloud system while using different local devices and vendor access.",
     "intro": "Ten outlets may share one cloud system while using different local devices and vendor access. A clean review at one site does not prove the same standard elsewhere.",
     "sections": [
@@ -414,9 +414,9 @@ export const opsArticles = [
 export const controlsArticles = [
   {
     "slug": "shopify-security-checklist",
-    "title": "Shopify security checklist for a small Indian store",
-    "keyword": "Shopify security checklist",
-    "description": "Shopify security checklist for a small Indian store. Practical checks, clear ownership and a way to verify the process works.",
+    "title": "Shopify security checklist for a small store",
+    "keyword": "Shopify security checklist Australia",
+    "description": "Check who controls payouts, storefront access, apps and recovery before your next campaign or agency handover.",
     "intro": "Your freelancer has finished a sale campaign. Orders are still coming in, but their store access remains active and nobody remembers which discount app they installed. The priority is not a new security subscription. It is knowing who can change the store, who can move money, and who will pick up the phone if orders stop.",
     "sections": [
       {
@@ -456,7 +456,7 @@ export const controlsArticles = [
     "title": "A WordPress maintenance checklist for lead-generating websites",
     "keyword": "WordPress maintenance checklist",
     "description": "A WordPress maintenance checklist for lead-generating websites. Practical checks, clear ownership and a way to verify the process works.",
-    "intro": "A Hyderabad services firm updates a form plugin on Friday. The homepage still loads, so nobody notices that Monday’s enquiries never reached the inbox. Good maintenance ends with a verified business action, not a green update badge. Build a repeatable release checklist around the one or two actions that pay for the site.",
+    "intro": "A Geelong services firm updates a form plugin on Friday. The homepage still loads, so nobody notices that Monday’s enquiries never reached the inbox. Good maintenance ends with a verified business action, not a green update badge. Build a repeatable release checklist around the one or two actions that pay for the site.",
     "sections": [
       {
         "heading": "Prepare a safe maintenance window",
@@ -573,7 +573,7 @@ export const controlsArticles = [
     "title": "Invoice fraud prevention checklist for accounts payable",
     "keyword": "invoice fraud prevention",
     "description": "Invoice fraud prevention checklist for accounts payable. Practical checks, clear ownership and a way to verify the process works.",
-    "intro": "A project manager forwards a legitimate-looking ₹6 lakh invoice with “urgent” in the subject. The bank details are unchanged, but the job was already billed under a slightly different invoice number. Preventing invoice fraud is broader than checking bank details: prove that this charge is real, due and not already paid.",
+    "intro": "A project manager forwards a legitimate-looking A$6,000 invoice with “urgent” in the subject. The bank details are unchanged, but the job was already billed under a slightly different invoice number. Preventing invoice fraud is broader than checking bank details: prove that this charge is real, due and not already paid.",
     "sections": [
       {
         "heading": "Check the invoice against work received",
@@ -726,10 +726,10 @@ export const controlsArticles = [
   },
   {
     "slug": "secure-payment-gateway-checklist",
-    "title": "Secure payment gateway checklist for an Indian online store",
-    "keyword": "secure payment gateway checklist",
-    "description": "Secure payment gateway checklist for an Indian online store. Practical checks, clear ownership and a way to verify the process works.",
-    "intro": "A customer says their UPI app showed success, but the store lists the order as unpaid. The warehouse wants to dispatch now. A secure payment integration is not only about protecting checkout; it is about getting a reliable transaction status and giving finance a way to resolve discrepancies.",
+    "title": "Secure payment gateway checklist for online stores",
+    "keyword": "secure payment gateway checklist Australia",
+    "description": "Check payment status, refunds and settlement records before you rely on a new checkout or dispatch workflow.",
+    "intro": "A customer says their banking app showed success, but the store lists the order as unpaid. The warehouse wants to dispatch now. A secure payment integration is not only about protecting checkout; it is about getting a reliable transaction status and giving finance a way to resolve discrepancies.",
     "sections": [
       {
         "heading": "Agree responsibilities before integrating",
