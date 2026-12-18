@@ -25,7 +25,7 @@ export function Layout({children}: {children: React.ReactNode}) {
 }
 
 export function Hero({label, title, description, children}: {label: string; title: string; description: string; children?: React.ReactNode}) {
-  return <section className="border-b border-blue-100 bg-gradient-to-br from-slate-50 via-blue-50 to-white"><div className={`${container} py-9 sm:py-14 lg:py-16`}><p className="flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-blue-800"><ShieldCheck aria-hidden="true" className="h-4 w-4" />{label}</p><h1 className="mt-4 max-w-4xl text-[clamp(2rem,5.7vw,4.25rem)] font-semibold leading-[1.06] tracking-tight">{title}</h1><p className="mt-4 max-w-2xl text-base leading-7 text-slate-700 sm:text-lg">{description}</p>{children && <div className="mt-6 flex flex-wrap gap-3">{children}</div>}</div></section>;
+  return <section className="border-b border-blue-100 bg-gradient-to-br from-slate-50 via-blue-50 to-white"><div className={`${container} py-9 sm:py-14 lg:py-16`}><p className={`flex items-center gap-2 text-xs font-bold tracking-widest text-blue-800 ${label.includes("11i") ? "normal-case" : "uppercase"}`}><ShieldCheck aria-hidden="true" className="h-4 w-4" />{label}</p><h1 className="mt-4 max-w-4xl text-[clamp(2rem,5.7vw,4.25rem)] font-semibold leading-[1.06] tracking-tight">{title}</h1><p className="mt-4 max-w-2xl text-base leading-7 text-slate-700 sm:text-lg">{description}</p>{children && <div className="mt-6 flex flex-wrap gap-3">{children}</div>}</div></section>;
 }
 
 export function Bread({label}: {label: string}) {
