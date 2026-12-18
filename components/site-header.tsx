@@ -29,6 +29,7 @@ const groups = [
   ]},
   { label:"Resources", links:[
     ["/blog","All guides"],
+    ["/technical-seo","Technical SEO guides"],
     ["/local-visibility-audit","Free local visibility audit"],
     ["/cybersecurity/checklist","Free cyber readiness checklist"],
     ["/industries","Browse industries"],
