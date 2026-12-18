@@ -24,7 +24,11 @@ export async function generateMetadata({params}: Props): Promise<Metadata> {
   const {slug} = await params;
   const guide = technicalGuides.find(item=>item.slug===slug);
   if(!guide) notFound();
-  return {title: guide.title+" | 11i", description: guide.description, alternates: {canonical: "https://11i.co"+technicalBase+"/"+slug}};
+  const canonical = "https://11i.co"+technicalBase+"/"+slug;
+  return {title: guide.title, description: guide.description, alternates: {canonical},
+    openGraph: { type: "article", title: guide.title, description: guide.description, url: canonical },
+    twitter: { card: "summary", title: guide.title, description: guide.description },
+  };
 }
 export default async function TechnicalGuide({params}: Props) {
   const {slug} = await params;

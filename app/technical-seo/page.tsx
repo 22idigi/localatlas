@@ -3,8 +3,10 @@ import Link from "next/link";
 import { technicalBase, technicalGuides } from "@/lib/technical-seo-content";
 
 export const metadata: Metadata = {
-  title: "Technical SEO Guides for Ecommerce | 11i",
+  title: "Technical SEO Guides for Ecommerce",
   description: "Fix ecommerce search problems with practical checks for Merchant Center prices, stock, product URLs and broken links.",
+  openGraph: { type: "website", title: "Technical SEO guides for ecommerce", description: "Practical checks for Merchant Center prices, stock, product URLs and broken links.", url: "https://11i.co/technical-seo" },
+  twitter: { card: "summary", title: "Technical SEO guides for ecommerce", description: "Practical checks for Merchant Center prices, stock, product URLs and broken links." },
   alternates: { canonical: "https://11i.co/technical-seo" },
 };
 
