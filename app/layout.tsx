@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Script from "next/script";
 import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import "./globals.css";
@@ -18,6 +17,6 @@ export const metadata: Metadata = {
   openGraph: { type: "website", locale: "en_IN", url: "https://11i.co", siteName: "11i", title: "11i | Maps management, Local SEO & Cybersecurity", description: "Keep business listings accurate, improve local visibility and protect everyday operations.", images: [{ url: "/victoria/11i-offers.png", width: 1200, height: 630, alt: "11i: Maps management, Local SEO and cybersecurity" }] },
   twitter: { card: "summary_large_image", title: "11i | Maps management, Local SEO & Cybersecurity", description: "Keep business listings accurate, improve local visibility and protect everyday operations.", images: ["/victoria/11i-offers.png"] },
 };
-const organization = { "@context": "https://schema.org", "@type": "Organization", name: "11i", url: "https://11i.co", logo: "https://11i.co/11i-maps-logo.png", email: "hi@11i.co", contactPoint: [{ "@type": "ContactPoint", telephone: "+91-9885111101", contactType: "sales", availableLanguage: ["English"] }] };
-const website = { "@context": "https://schema.org", "@type": "WebSite", name: "11i", url: "https://11i.co", description: "Multi-location Maps management, local SEO and cybersecurity readiness." };
-export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) { return <html lang="en" suppressHydrationWarning><body>{children}<WhatsAppFloater /><Analytics /><SpeedInsights /><Script id="organization-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organization) }} /><Script id="website-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(website) }} /></body></html>; }
+const organization = { "@context": "https://schema.org", "@type": "Organization", "@id": "https://11i.co/#organization", name: "11i", url: "https://11i.co", logo: "https://11i.co/11i-maps-logo.png", email: "hi@11i.co", contactPoint: [{ "@type": "ContactPoint", telephone: "+91-9885111101", contactType: "sales", availableLanguage: ["English"] }] };
+const website = { "@context": "https://schema.org", "@type": "WebSite", "@id": "https://11i.co/#website", publisher: { "@id": "https://11i.co/#organization" }, name: "11i", url: "https://11i.co", description: "Multi-location Maps management, local SEO and cybersecurity readiness." };
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) { return <html lang="en" suppressHydrationWarning><body>{children}<WhatsAppFloater /><Analytics /><SpeedInsights /><script id="organization-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organization).replace(/</g, "\\u003c") }} /><script id="website-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(website).replace(/</g, "\\u003c") }} /></body></html>; }
