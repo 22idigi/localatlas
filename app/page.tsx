@@ -17,11 +17,11 @@ export const metadata: Metadata = {
 const offers = [
   {
     id:"maps", n:"01", type:"Software", title:"Multi-location Maps management", icon:MapPin,
-    description:"Update Google Business Profile details across branches without chasing separate spreadsheets. Keep each location’s owners, hours and booking links in one place.",
+    description:"Keep approved branch facts, named owners, hours and booking links in one place. Available connections are confirmed before onboarding.",
     before:"A customer checks the holiday hours for the wrong branch.",
     after:"Each branch has an approved hours record, a named owner and its own booking link.",
     measure:"Branches with verified hours and working links",
-    href:"/maps", action:"Explore 11i Maps", extra:"/features/google-business-profile", detail:"Google Business Profile connections",
+    href:"/maps", action:"Explore 11i Maps", extra:"/local-visibility-audit", detail:"Check branch readiness (free self-assessment)",
   },
   {
     id:"local-seo", n:"02", type:"Managed service", title:"Local SEO that gives customers a next step", icon:Search,
@@ -65,8 +65,8 @@ export default function HomePage() {
     <section className="border-b border-slate-200 bg-[linear-gradient(120deg,#f8fafc,#fff_42%,#e9f2ff)]">
       <div className={width + " grid items-center gap-6 py-8 sm:gap-10 sm:py-14 lg:grid-cols-[minmax(0,1.08fr)_minmax(0,.92fr)]"}>
         <div><p className={label}>Maps management · Local SEO · Cybersecurity</p><h1 className="mt-3 max-w-3xl text-[clamp(2.15rem,5vw,4.3rem)] font-semibold leading-[1.06] tracking-tight text-slate-950">Make it easy to find you.<br />Keep it easy to run.</h1>
-          <p className="mt-4 max-w-xl text-base leading-7 text-slate-700 sm:text-lg">Keep Google Maps accurate across branches. Turn local searches into clear next steps. Protect the accounts, payments and backups that keep your business open.</p>
-          <div className="mt-5 flex flex-wrap gap-3"><a href="#free-tools" className={primary}>Start a free check <ArrowDown aria-hidden="true" className="h-4 w-4" /></a><a href="#products" className={secondary}>Compare the three offers</a></div>
+          <p className="mt-4 max-w-xl text-base leading-7 text-slate-700 sm:text-lg">Plan accurate Google Maps information across branches. Turn local searches into clear next steps. Protect the accounts, payments and backups that keep your business open.</p>
+          <p className="mt-3 text-sm leading-6 text-slate-700"><Link className={textLink} href="/blog/google-maps-holiday-hours-multiple-locations">Holiday hours: a 10-minute branch checklist</Link></p><div className="mt-5 flex flex-wrap gap-3"><a href="#free-tools" className={primary}>Start a free check <ArrowDown aria-hidden="true" className="h-4 w-4" /></a><a href="#products" className={secondary}>Compare the three offers</a></div>
         </div>
         <WorkflowGraphic />
       </div>
